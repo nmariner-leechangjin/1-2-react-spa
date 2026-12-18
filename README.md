@@ -3,8 +3,9 @@
 코디세이(Codyssey) React SPA 미션 — 소매·외식 매장 운영자가 떠오르는 **메뉴 아이디어를 기록**하고, 예상 판매가·원가로 **마진율**을 계산해 보는 웹 앱입니다.
 Vite + React로 만든 SPA이며, 데이터 저장·인증은 **Supabase**(Postgres + Auth)를 사용하고 **Vercel**에 배포합니다.
 
-- 배포 URL: _(Vercel 배포 후 기입)_
+- 배포 URL: <https://1-2-react-spa.vercel.app>
 - 저장소: <https://github.com/nmariner-leechangjin/1-2-react-spa>
+- Supabase 프로젝트: `menu-idea-note` (ref `awwrysdacqdnfncejyta`, Northeast Asia (Seoul) / `ap-northeast-2`)
 
 ---
 
